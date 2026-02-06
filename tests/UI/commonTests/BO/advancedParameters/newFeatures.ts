@@ -26,6 +26,9 @@ function setFeatureFlag(featureFlag: string, expectedStatus: boolean, baseContex
     case boFeatureFlagPage.featureFlagImprovedShipment:
       title = 'Improved shipment';
       break;
+    case 'one_page_checkout':
+      title = 'One-page checkout';
+      break;
     default:
       throw new Error(`The feature flag ${featureFlag} is not defined`);
   }
